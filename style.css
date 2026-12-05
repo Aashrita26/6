@@ -35,6 +35,9 @@ figure {
  text-align: center;
 
 }
+figcaption {
+    text-align: center;
+}
 
 .grid {
     display: grid;
@@ -43,10 +46,13 @@ figure {
 }
 div img,
 figure img {
-    width: 150px;
-    height: 150px;
-    display: block;
-    margin: auto;
+
+ width: 100%;
+
+ height: auto;
+
+ display: block;
+
 }
 
 /* Tablet View */
