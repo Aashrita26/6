@@ -30,12 +30,11 @@ figure {
     margin: 0;
 }
 
-main {
+.grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 10px;
 }
-
 div img,
 figure img {
     width: 150px;
