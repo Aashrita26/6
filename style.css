@@ -25,9 +25,15 @@ img {
 }
 
 figure {
-    border: 2px solid #000;
-    padding: 10px;
-    margin: 0;
+
+ border: 2px solid #000;
+
+ padding: 10px;
+
+ margin: 0;
+
+ text-align: center;
+
 }
 
 .grid {
@@ -64,9 +70,19 @@ figure img {
 /* Large Screen View */
 @media screen and (min-width: 992px) {
 
-    figure {
-        border-radius: 0;
-    }
+ figure {
+
+ border-radius: 0;
+
+ }
+
+ figure:nth-child(3n) {
+
+ grid-column: 1 / span 2;
+
+ }
+
+}
 
 
 
