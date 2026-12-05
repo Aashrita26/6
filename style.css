@@ -46,8 +46,10 @@ figure img {
 /* Tablet View */
 @media screen and (min-width: 772px) {
 
-    main {
+    .grid {
+        display: grid;
         grid-template-columns: 1fr 1fr;
+        gap: 10px;
     }
 
     figure {
@@ -65,38 +67,6 @@ figure img {
     figure {
         border-radius: 0;
     }
-
-    figure:nth-child(3n) {
-        grid-column: 1 / span 2;
-    }
-}
-
-/* Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    * {
-        scroll-behavior: auto;
-    }
-}
-
-/* Dark Mode */
-@media (prefers-color-scheme: dark) {
-
-    figure {
-        background-color: #333;
-        color: #f5e66d;
-        border-color: #000;
-    }
-
-    a {
-        color: #f5e66d;
-    }
-}
-
 
 
 
