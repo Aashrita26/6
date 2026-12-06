@@ -79,6 +79,17 @@ a {
         object-position: center 35%;
     }
 }
+/* Dark Color Scheme */
+@media (prefers-color-scheme: dark) {
+    .grid figure {
+        background-color: #231f20;
+        border-color: #000;
+    }
+
+    .grid figcaption {
+        color: #f5c518;
+    }
+}
 
 
 
