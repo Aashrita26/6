@@ -9,7 +9,7 @@ h1 {
 }
 
 p {
-    font-size: 25px;
+    font-size: 18px;
     text-align: center;
 }
 
@@ -36,7 +36,7 @@ figure {
 figure img {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 200px;
     object-fit: cover;
 }
 
@@ -71,7 +71,6 @@ figcaption {
         grid-column: 1 / -1;
     }
 }
-
 
 
 
