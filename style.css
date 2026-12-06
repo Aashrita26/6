@@ -75,9 +75,9 @@ a {
 
     .grid figure img {
         height: 400px;
+        object-fit: contain;
     }
 }
-
 
 
 
