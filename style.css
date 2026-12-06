@@ -79,8 +79,8 @@ a {
         object-position: center 35%;
     }
 }
-/* Dark Color Scheme */
-@media (prefers-color-scheme: dark) {
+/* Dark Color Scheme (tablet and large screens) */
+@media (min-width: 772px) and (prefers-color-scheme: dark) {
     .grid figure {
         background-color: #231f20;
         border-color: #000;
