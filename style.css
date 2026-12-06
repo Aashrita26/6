@@ -1,67 +1,55 @@
 body {
     background-color: #dedede;
+    font-family: Arial, sans-serif;
 }
 
 h1 {
     text-align: center;
-    font-family: Arial, sans-serif;
     font-size: 32px;
+}
+
+p {
+    font-size: 25px;
+    text-align: center;
 }
 
 a {
     color: #000;
     text-decoration: none;
-    font-family: Arial, sans-serif;
 }
 
-p {
-    font-size: 25px;
-    font-family: Arial, sans-serif;
-    text-align: center;
-}
-
-img {
-    width: 100%;
-}
-
-figure {
-
- border: 2px solid #000;
-
- padding: 10px;
-
- margin: 0;
-
- text-align: center;
-
-}
-figcaption {
-    text-align: center;
-}
-
+/* Mobile first: one column, 10px gap */
 .grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 10px;
 }
-div img,
+
+figure {
+    margin: 0;
+    border: 3px solid #000;
+    border-radius: 20px;
+    background-color: #231f20;
+    overflow: hidden;
+}
+
 figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
 
- width: 100%;
-
- height: auto;
-
- display: block;
-
+figcaption {
+    color: #f5c518;
+    text-align: center;
+    padding: 8px;
 }
 
 /* Tablet View */
 @media screen and (min-width: 772px) {
-
     .grid {
-        display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 10px;
     }
 
     figure {
@@ -69,27 +57,20 @@ figure img {
     }
 
     figure:last-child {
-        grid-column: 1 / span 2;
+        grid-column: 1 / -1;
     }
 }
 
 /* Large Screen View */
 @media screen and (min-width: 992px) {
+    figure {
+        border-radius: 0;
+    }
 
- figure {
-
- border-radius: 0;
-
- }
-
- figure:nth-child(3n) {
-
- grid-column: 1 / span 2;
-
- }
-
+    figure:nth-child(3n) {
+        grid-column: 1 / -1;
+    }
 }
-
 
 
 
